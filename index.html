@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sam Glover, Pianist</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Sam Glover is a pianist from Salt Lake City studying piano performance at the University of Utah. Read his biography, see where he has performed, and get in touch for bookings.">
+<meta name="theme-color" content="#F8F5EE" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#060C20" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Sam Glover, Pianist">
+<meta property="og:description" content="Pianist from Salt Lake City. Biography, venues and bookings.">
+<meta property="og:image" content="https://samgloverstudio.github.io/sam-tonhalle.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23060C20'/%3E%3Crect x='7' y='20' width='14' height='3' fill='%23EB9F81'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,800;9..144,900&family=Instrument+Sans:wght@400;500&display=swap">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Sam Glover","jobTitle":"Pianist","email":"mailto:samgloverstudio@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Salt Lake City","addressRegion":"UT","addressCountry":"US"},"affiliation":{"@type":"CollegeOrUniversity","name":"University of Utah"}}</script>
+<style>
+/* VOICE: intimate, confident, quiet between bold moments (Sam Glover Studio design system).
+   IDEA: a recital programme seen through Rothko and Picasso — colour fields as planes, one ember line as the signature.
+   PICTURE: Sam's Tonhalle bow, in front of a blue field, partial colour.
+   COLOUR and TYPE: paper/ink, blue fields, rust only as 6px lines; Fraunces for name and headings, Instrument Sans for reading.
+   LAYOUT: 12-column grid to 1200px; one Cubist move per section, bold and calm sections alternating. */
+:root{--bg:#F8F5EE;--surface:#EBE7E2;--text:#060C20;--muted:#575B61;--accent-text:#32599A;--link:#32599A;--accent:#993519;--field:#32599A;--field2:#192853;--border:#D4D0CC;--border-strong:#75787B;--track:#FFE1D1;--fill:#993519;--focus:#4379BC;--display:"Fraunces",Georgia,"Times New Roman",serif;--body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--inhale:cubic-bezier(0.22,1,0.36,1);--exhale:cubic-bezier(0.4,0,0.2,1);--margin:clamp(20px,5vw,80px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#060C20;--surface:#0C1331;--text:#F8F5EE;--muted:#B6B4B1;--accent-text:#87BAE8;--link:#87BAE8;--accent:#EB9F81;--field:#32599A;--field2:#4379BC;--border:#3F424A;--border-strong:#949693;--track:#75220C;--fill:#EB9F81;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#060C20;--surface:#0C1331;--text:#F8F5EE;--muted:#B6B4B1;--accent-text:#87BAE8;--link:#87BAE8;--accent:#EB9F81;--field:#32599A;--field2:#4379BC;--border:#3F424A;--border-strong:#949693;--track:#75220C;--fill:#EB9F81;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/28px var(--body);overflow-x:clip;transition:background-color 600ms var(--exhale),color 600ms var(--exhale)}
+.wrap{max-width:1200px;margin:0 auto;padding:0 var(--margin)}
+.label{font:500 14px/20px var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--accent-text);margin:0}
+.h1{font:800 clamp(30px,4vw,36px)/1.1 var(--display);font-variation-settings:'opsz' 144;margin:0;text-wrap:balance}
+.ember{display:block;height:6px;background:var(--accent);transform-origin:left center}
+a{color:var(--link)}
+:focus-visible{outline:none;box-shadow:0 0 0 3px var(--focus)}
+.skip{position:absolute;left:12px;top:-60px;z-index:50;background:var(--text);color:var(--bg);padding:10px 14px;font:500 14px var(--body);text-decoration:none}
+.skip:focus{top:12px}
+.reveal{opacity:0;transform:translate3d(0,16px,0);transition:opacity 800ms var(--inhale),transform 800ms var(--inhale)}
+.in .reveal,.reveal.in{opacity:1;transform:none}
+.in .ember.draw{transform:scaleX(1)}
+.ember.draw{transform:scaleX(0);transition:transform 1100ms var(--inhale) 300ms}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}.ember.draw{transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<style>
+.nav{position:fixed;inset:0 0 auto;z-index:20;background:var(--bg);transition:transform 600ms var(--inhale),background-color 600ms var(--exhale)}
+.nav.away{transform:translate3d(0,-100%,0)}
+.nav .wrap{display:flex;align-items:center;height:72px}
+.wm{font:900 22px/1 var(--display);font-variation-settings:'opsz' 144;color:var(--text);text-decoration:none;white-space:nowrap;margin-right:24px}
+.links{display:flex;gap:24px}
+.links a,.word{position:relative;font:500 14px/20px var(--body);letter-spacing:.06em;color:var(--text);text-decoration:none;padding:12px 0}
+.links a::after,.word::after{content:"";position:absolute;left:0;right:0;bottom:8px;height:2px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform 180ms var(--inhale)}
+.links a:hover::after,.links a[aria-current]::after,.word:hover::after{transform:scaleX(1)}
+.links a[aria-current]{color:var(--accent-text)}
+.word{all:unset;position:relative;font:500 14px/20px var(--body);letter-spacing:.06em;color:var(--muted);cursor:pointer;padding:12px 0;min-height:44px;box-sizing:border-box}
+.nav .word{margin-left:auto}
+.menu-btn{display:none;margin-left:auto;color:var(--text)}
+@media (max-width:720px){.links,.nav .theme{display:none}.menu-btn{display:block}}
+.menu{position:fixed;inset:0;z-index:40;background:#060C20;color:#F8F5EE;opacity:0;visibility:hidden;overflow:hidden;transition:opacity 600ms var(--inhale),visibility 0s linear 600ms}
+.menu.open{opacity:1;visibility:visible;transition:opacity 600ms var(--inhale),visibility 0s}
+.menu .wrap{display:flex;align-items:center;height:72px}
+.menu .wm,.menu .word{color:#F8F5EE}
+.menu .close{margin-left:auto}
+.mp1,.mp2{position:absolute;transition:transform 1200ms var(--inhale)}
+.mp1{right:-10%;top:52%;width:60%;height:24%;background:#32599A;transform:translate3d(0,-240px,0);transition-delay:150ms}
+.mp2{right:14%;top:68%;width:44%;height:24%;background:#192853;outline:6px solid #060C20;transform:translate3d(0,260px,0);transition-delay:300ms}
+.menu.open .mp1,.menu.open .mp2{transform:none}
+.big{position:relative;display:flex;flex-direction:column;gap:14px;padding:32px var(--margin)}
+.big a{font:900 44px/1 var(--display);font-variation-settings:'opsz' 144;color:#F8F5EE;text-decoration:none;opacity:0;transform:translate3d(0,14px,0);transition:opacity 800ms var(--inhale),transform 800ms var(--inhale)}
+.big .word{color:#B6B4B1;margin-top:20px;opacity:0;transition:opacity 800ms var(--inhale) 900ms}
+.menu.open .big a,.menu.open .big .word{opacity:1;transform:none}
+</style>
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="wm" href="#top">Sam Glover</a>
+    <nav class="links" aria-label="Main">
+      <a href="#about">ABOUT</a><a href="#contact">CONTACT</a>
+    </nav>
+    <button class="word theme" data-theme-switch>DARK</button>
+    <button class="word menu-btn" id="menuOpen" aria-expanded="false" aria-controls="menu">MENU</button>
+  </div>
+</header>
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Site menu">
+  <div class="mp1" aria-hidden="true"></div><div class="mp2" aria-hidden="true"></div>
+  <div class="wrap"><span class="wm">Sam Glover</span><button class="word close" id="menuClose">CLOSE</button></div>
+  <nav class="big" aria-label="Main">
+    <a href="#about">About</a><a href="#contact">Contact</a>
+    <button class="word" data-theme-switch>DARK</button>
+  </nav>
+</div>
+
+<main id="main">
+<style>
+.hero{padding-top:72px}
+.hero .wrap{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:center;min-height:min(86vh,760px);padding-top:clamp(24px,5vh,56px);padding-bottom:clamp(40px,8vh,96px)}
+.hero-text{grid-column:1/7;position:relative;z-index:2}
+.name{font:900 clamp(60px,8.4vw,112px)/.94 var(--display);font-variation-settings:'opsz' 144;margin:0;letter-spacing:-.01em}
+.name .ember{width:1.6em;margin-top:.08em;height:6px}
+.hero-text .label{margin-top:24px}
+.stage{grid-column:7/13;position:relative;height:clamp(420px,64vh,600px)}
+.field{position:absolute;left:0;top:0;width:58%;height:56%;background:var(--field)}
+.photo{position:absolute;right:0;top:20%;width:70%;height:72%;margin:0;outline:6px solid var(--bg);background:var(--surface);z-index:1}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:46% 48%;filter:grayscale(.55);display:block}
+.stage .ember{position:absolute;left:30%;top:calc(92% + 16px);width:96px;z-index:2}
+.h-anim{will-change:transform,opacity}
+.pre .name-t{opacity:0;transform:translate3d(0,20px,0)}
+.pre .name .ember,.pre .stage .ember{transform:scaleX(0)}
+.pre .field{opacity:0;transform:translate3d(0,-240px,0)}
+.pre .photo{opacity:0;transform:translate3d(0,240px,0)}
+.pre .hero-text .label{opacity:0;transform:translate3d(0,16px,0)}
+@media (max-width:760px){.hero .wrap{min-height:0;row-gap:40px}.hero-text,.stage{grid-column:1/-1}.stage{height:clamp(380px,110vw,520px)}.field{width:62%;height:50%}.photo{width:78%;top:16%;height:76%}.stage .ember{top:calc(92% + 14px);left:22%}}
+</style>
+<section class="hero pre" id="top" aria-label="Sam Glover, pianist">
+  <div class="wrap">
+    <div class="hero-text">
+      <h1 class="name"><span class="name-t h-anim" style="display:block">Sam<br>Glover</span><span class="ember h-anim" aria-hidden="true"></span></h1>
+      <p class="label h-anim">PIANIST</p>
+    </div>
+    <div class="stage">
+      <div class="field h-anim" aria-hidden="true"></div>
+      <figure class="photo h-anim"><img src="sam-tonhalle.jpg" width="1200" height="1600" alt="Sam Glover bowing beside the piano on the stage of the Tonhalle St. Gallen as the audience applauds" fetchpriority="high"></figure>
+      <span class="ember h-anim" aria-hidden="true"></span>
+    </div>
+  </div>
+</section>
+
+<style>
+.intro .wrap{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;padding-top:clamp(48px,8vw,96px);padding-bottom:clamp(64px,10vw,128px)}
+.intro .label{grid-column:1/4;padding-top:6px}
+.intro .copy{grid-column:4/11;max-width:62ch}
+.lead{font:400 20px/32px var(--body);margin:0 0 16px}
+.intro p:last-child{margin:0}
+@media (max-width:760px){.intro .label,.intro .copy{grid-column:1/-1}.intro .label{margin-bottom:16px}}
+</style>
+<section class="intro" aria-labelledby="intro-l">
+  <div class="wrap reveal">
+    <p class="label" id="intro-l">IN BRIEF</p>
+    <div class="copy">
+      <p class="lead">Sam Glover is a pianist from Salt Lake City who studies piano performance at the University of Utah with Vedrana Subotić. His repertoire centers on the Romantic era, and he aims for a direct, personal connection between the music and each listener.</p>
+      <p>He won first prize in the University of Utah Liszt Festival Competition and has performed at the Tonhalle St. Gallen in Switzerland, Prague’s Břevnov Monastery and the Piazza Duomo in Acqui Terme, Italy.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.about{background:var(--surface);transition:background-color 600ms var(--exhale)}
+.about .wrap{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;padding-top:clamp(64px,10vw,128px);padding-bottom:clamp(64px,10vw,128px)}
+.about .side{grid-column:1/4}
+.about .side .ember{width:88px;margin-top:16px}
+.bio{grid-column:4/11;max-width:66ch}
+.bio p{margin:0 0 20px}
+.bio p:first-child{font:400 20px/32px var(--body)}
+.venues{grid-column:4/11;margin-top:40px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:24px}
+.venues .ember{width:32px;margin-top:10px}
+.venues ul{list-style:none;margin:0;padding:0;max-width:480px}
+.venues li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:8px 0;border-top:1px solid var(--border)}
+.venues li:last-child{border-bottom:1px solid var(--border)}
+.venues .v{font-weight:500}
+.venues .p{font-size:14px;line-height:20px;color:var(--muted);text-align:right}
+@media (max-width:760px){.about .side,.bio,.venues{grid-column:1/-1}.about .side{margin-bottom:24px}.venues{grid-template-columns:1fr}.venues li{flex-direction:column;gap:2px}.venues .p{text-align:left}}
+</style>
+<section class="about" id="about" aria-labelledby="about-h">
+  <div class="wrap">
+    <div class="side reveal"><p class="label">ABOUT</p><h2 class="h1" id="about-h" style="margin-top:8px">Biography</h2><span class="ember draw" aria-hidden="true"></span></div>
+    <div class="bio reveal">
+      <p>Sam Glover is drawn to music with a wide emotional range: the clear structure of Bach, the fire and virtuosity of Liszt, the sweeping lyricism of Rachmaninoff, and the mystical color of Scriabin. Whatever he plays, he approaches the piano with an ear for color, aiming to make every performance as varied and vivid as the music itself.</p>
+      <p>He treats the score as a starting point, listening for the music beneath the notes and shaping each phrase by feel. In every performance, his aim is a direct, personal connection between the music and each listener.</p>
+      <p>Sam is an undergraduate in piano performance at the University of Utah, where he studies with Vedrana Subotić. Before college, he studied with Eunyoung Choi.</p>
+      <p>As a first-semester undergraduate, before entering the performance program, Sam was selected as a finalist in the University of Utah’s Liszt Festival Competition, competing against graduate students, and received honorable mention. Adjudicator Dario Ntaca then invited him to the Weltmusik Piano Festival in Switzerland, where he was the only American participant. Through Ntaca, he met Martha Argerich, and that evening led to a photograph with her in <i>The New York Times</i>. On the festival’s final night, he performed Rachmaninoff’s Prelude in G major for a packed Tonhalle.</p>
+      <p>He later won first prize in the same competition, performing Liszt’s <i>Vallée d’Obermann</i> at Libby Gardner Concert Hall. He has also performed with the InterHarmony International Music Festival and the Prague Piano Festival, at venues including Prague’s Břevnov Monastery and the Piazza Duomo in Acqui Terme, Italy.</p>
+      <p>Sam is president of the Music Entrepreneurship Club at the University of Utah, which connects students with career opportunities in music. In 2026, he and Vedrana Subotić secured University of Utah Fine Arts Fees grant funding to launch Utah’s first music entrepreneurship conference.</p>
+      <p style="margin:0">He is currently preparing his junior recital, with works by Liszt, Rachmaninoff, Chopin, Scriabin and Bortkiewicz.</p>
+    </div>
+    <div class="venues reveal">
+      <div><p class="label">HAS PLAYED</p><span class="ember draw" aria-hidden="true"></span></div>
+      <ul aria-label="Venues Sam has performed in">
+        <li><span class="v">Tonhalle St. Gallen</span><span class="p">St. Gallen, Switzerland</span></li>
+        <li><span class="v">Piazza Duomo</span><span class="p">Acqui Terme, Italy</span></li>
+        <li><span class="v">Břevnov Monastery</span><span class="p">Prague, Czech Republic</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact .wrap{padding-top:clamp(64px,10vw,128px);padding-bottom:clamp(64px,10vw,128px)}
+.contact .h1{margin-top:10px}
+.contact .ember{width:88px;margin:16px 0 32px}
+.mailrow{display:flex;align-items:baseline;gap:8px 24px;flex-wrap:wrap}
+.mail{font:800 clamp(22px,3.4vw,32px)/1.2 var(--display);font-variation-settings:'opsz' 144;color:var(--text);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px;text-decoration-color:var(--border);overflow-wrap:anywhere;transition:text-decoration-color 180ms var(--exhale)}
+.mail:hover{text-decoration-color:var(--text)}
+.cpy{color:var(--muted)}
+.cpy:hover{color:var(--accent-text)}
+</style>
+<section class="contact" id="contact" aria-labelledby="contact-h">
+  <div class="wrap reveal">
+    <p class="label">CONTACT</p>
+    <h2 class="h1" id="contact-h">Bookings and inquiries</h2>
+    <span class="ember draw" aria-hidden="true"></span>
+    <div class="mailrow">
+      <a class="mail" href="mailto:samgloverstudio@gmail.com">samgloverstudio@gmail.com</a>
+      <button class="word cpy" id="copy" aria-live="polite">COPY</button>
+    </div>
+  </div>
+</section>
+</main>
+
+<style>
+.foot .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:baseline;justify-content:space-between;padding-top:24px;padding-bottom:40px;border-top:1px solid var(--border);font-size:14px;line-height:20px;color:var(--muted)}
+.foot .wm{font-size:18px;margin:0}
+</style>
+<footer class="foot"><div class="wrap"><a class="wm" href="#top">Sam Glover</a><span>Pianist · Salt Lake City · © 2026</span></div></footer>
+
+<script>
+{
+const html=document.documentElement,reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const themeNow=()=>html.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+const label=()=>document.querySelectorAll('[data-theme-switch]').forEach(b=>{const d=themeNow()==='dark';b.textContent=d?'LIGHT':'DARK';b.setAttribute('aria-label',d?'Switch to light theme':'Switch to dark theme')});
+try{const s=localStorage.getItem('sg-theme');if(s==='dark'||s==='light')html.dataset.theme=s}catch(e){}
+label();
+document.querySelectorAll('[data-theme-switch]').forEach(b=>b.addEventListener('click',()=>{const n=themeNow()==='dark'?'light':'dark';html.dataset.theme=n;try{localStorage.setItem('sg-theme',n)}catch(e){}label()}));
+new MutationObserver(label).observe(html,{attributes:true,attributeFilter:['data-theme']});
+
+const nav=document.getElementById('nav');let lastY=scrollY;
+addEventListener('scroll',()=>{const y=scrollY;if(y<80||y<lastY-4)nav.classList.remove('away');else if(y>lastY+4)nav.classList.add('away');lastY=y},{passive:true});
+nav.addEventListener('focusin',()=>nav.classList.remove('away'));
+
+const menu=document.getElementById('menu'),openB=document.getElementById('menuOpen'),closeB=document.getElementById('menuClose');
+const setMenu=o=>{menu.querySelectorAll('.big a').forEach((a,i)=>a.style.transitionDelay=(o?450+[0,140][i]:0)+'ms');menu.classList.toggle('open',o);openB.setAttribute('aria-expanded',String(o));document.body.style.overflow=o?'hidden':'';(o?closeB:openB).focus()};
+openB.addEventListener('click',()=>setMenu(true));closeB.addEventListener('click',()=>setMenu(false));
+menu.querySelectorAll('.big a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
+document.addEventListener('keydown',e=>{if(!menu.classList.contains('open'))return;if(e.key==='Escape')setMenu(false);if(e.key==='Tab'){const f=[...menu.querySelectorAll('button,a')];const i=f.indexOf(document.activeElement);if(e.shiftKey&&i<=0){e.preventDefault();f[f.length-1].focus()}else if(!e.shiftKey&&i===f.length-1){e.preventDefault();f[0].focus()}}});
+
+const links=[...document.querySelectorAll('.links a')];
+const spy=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)links.forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+en.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+['about','contact'].forEach(id=>spy.observe(document.getElementById(id)));
+
+const reveal=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');en.target.querySelectorAll('.ember.draw').forEach(x=>x.closest('.reveal')||x.classList.add('in'));reveal.unobserve(en.target)}}),{rootMargin:'0px 0px -12% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>reveal.observe(el));
+
+const hero=document.querySelector('.hero');
+const steps=[['.name-t',0,1600,1400],['.name .ember',1000,1100,0],['.field',1250,1550,1000],['.photo',1500,1550,1000],['.hero-text .label',2200,800,800],['.stage .ember',2900,1100,0]];
+const E='cubic-bezier(0.22,1,0.36,1)';
+const startHero=()=>{if(reduce){hero.classList.remove('pre');return}steps.forEach(([s,d,t,o])=>{hero.querySelector(s).style.transition='transform '+t+'ms '+E+' '+d+'ms'+(o?', opacity '+o+'ms '+E+' '+d+'ms':'')});void hero.offsetWidth;requestAnimationFrame(()=>requestAnimationFrame(()=>hero.classList.remove('pre')))};
+let started=false;const go=()=>{if(!started){started=true;startHero()}};
+(document.fonts&&document.fonts.load?Promise.race([document.fonts.load('900 96px Fraunces').then(()=>document.fonts.ready),new Promise(r=>setTimeout(r,1500))]):Promise.resolve()).then(go);
+setTimeout(go,2000);
+
+const cp=document.getElementById('copy');
+cp.addEventListener('click',()=>{const done=()=>{cp.textContent='COPIED';setTimeout(()=>cp.textContent='COPY',2000)};try{navigator.clipboard.writeText('samgloverstudio@gmail.com').then(done,done)}catch(e){done()}});
+}
+</script>
+</body>
+</html>
