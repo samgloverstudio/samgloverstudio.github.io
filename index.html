@@ -78,7 +78,7 @@ a{color:var(--link)}
   <div class="wrap">
     <a class="wm" href="#top">Sam Glover</a>
     <nav class="links" aria-label="Main">
-      <a href="#about">ABOUT</a><a href="#contact">CONTACT</a>
+      <a href="#about">ABOUT</a><a href="#contact">CONTACT</a><a href="press/">PRESS</a>
     </nav>
     <button class="word theme" data-theme-switch>DARK</button>
     <button class="word menu-btn" id="menuOpen" aria-expanded="false" aria-controls="menu">MENU</button>
@@ -88,7 +88,7 @@ a{color:var(--link)}
   <div class="mp1" aria-hidden="true"></div><div class="mp2" aria-hidden="true"></div>
   <div class="wrap"><span class="wm">Sam Glover</span><button class="word close" id="menuClose">CLOSE</button></div>
   <nav class="big" aria-label="Main">
-    <a href="#about">About</a><a href="#contact">Contact</a>
+    <a href="#about">About</a><a href="#contact">Contact</a><a href="press/">Press</a>
     <button class="word" data-theme-switch>DARK</button>
   </nav>
 </div>
@@ -195,6 +195,7 @@ a{color:var(--link)}
 .mail:hover{text-decoration-color:var(--text)}
 .cpy{color:var(--muted)}
 .cpy:hover{color:var(--accent-text)}
+.presskit{margin:32px 0 0;color:var(--muted)}
 </style>
 <section class="contact" id="contact" aria-labelledby="contact-h">
   <div class="wrap reveal">
@@ -205,6 +206,7 @@ a{color:var(--link)}
       <a class="mail" href="mailto:samgloverstudio@gmail.com">samgloverstudio@gmail.com</a>
       <button class="word cpy" id="copy" aria-live="polite">COPY</button>
     </div>
+    <p class="presskit">Presenters and press: <a href="press/">download the press kit</a>.</p>
   </div>
 </section>
 </main>
@@ -230,7 +232,7 @@ addEventListener('scroll',()=>{const y=scrollY;if(y<80||y<lastY-4)nav.classList.
 nav.addEventListener('focusin',()=>nav.classList.remove('away'));
 
 const menu=document.getElementById('menu'),openB=document.getElementById('menuOpen'),closeB=document.getElementById('menuClose');
-const setMenu=o=>{menu.querySelectorAll('.big a').forEach((a,i)=>a.style.transitionDelay=(o?450+[0,140][i]:0)+'ms');menu.classList.toggle('open',o);openB.setAttribute('aria-expanded',String(o));document.body.style.overflow=o?'hidden':'';(o?closeB:openB).focus()};
+const setMenu=o=>{menu.querySelectorAll('.big a').forEach((a,i)=>a.style.transitionDelay=(o?450+[0,140,280][i]:0)+'ms');menu.classList.toggle('open',o);openB.setAttribute('aria-expanded',String(o));document.body.style.overflow=o?'hidden':'';(o?closeB:openB).focus()};
 openB.addEventListener('click',()=>setMenu(true));closeB.addEventListener('click',()=>setMenu(false));
 menu.querySelectorAll('.big a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
 document.addEventListener('keydown',e=>{if(!menu.classList.contains('open'))return;if(e.key==='Escape')setMenu(false);if(e.key==='Tab'){const f=[...menu.querySelectorAll('button,a')];const i=f.indexOf(document.activeElement);if(e.shiftKey&&i<=0){e.preventDefault();f[f.length-1].focus()}else if(!e.shiftKey&&i===f.length-1){e.preventDefault();f[0].focus()}}});
